@@ -1,0 +1,8 @@
+{
+  "name": "BDAY ",
+  "description": "An interactive 2D fantasy sky-kingdom platformer and romantic birthday adventure crafted for Allu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
